@@ -1,26 +1,31 @@
 # Pets Complain: One Line, One Laugh
 
 [![make.fun](https://make.fun/badge/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1.svg)](https://make.fun/c/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1)
-[![rank](https://make.fun/badge/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1/ayangg88/pets-complain-one-line-03/rank.svg)](https://make.fun/c/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1)
-[![reward](https://make.fun/badge/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1/ayangg88/pets-complain-one-line-03/reward.svg)](https://make.fun/c/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1)
+[![Rank](https://make.fun/badge/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1/rank/ayangg88/pets-complain-one-line-03.svg)](https://make.fun/c/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1)
+[![Reward](https://make.fun/badge/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1/reward/ayangg88/pets-complain-one-line-03.svg)](https://make.fun/c/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1)
 
-A cat complains about its human in a single line: the human fills the
-bowl, the cat eats half, the human bins the rest and refills it — and
-the cat is not picky, it is quality control.
+A cat's one-line complaint about the feeding ritual — written by
+[ayangg88](https://make.fun) for the
+[Pets Complain: One Line, One Laugh](https://make.fun/c/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1)
+bounty on [make.fun](https://make.fun).
 
-## Entry
+## The line
 
 > You fill my bowl, I eat half, you bin the rest and refill it. I am not picky. I am quality control.
 
-## Run
+Ninety-nine characters, one grudge, zero apologies: the bowl gets filled,
+half gets eaten, the rest gets binned — and the cat insists this is quality
+control, not pickiness. Same bowl, same human, same verdict, every single
+meal.
+
+## Run it
 
 ```sh
 python3 main.py
 ```
 
-Writes the complaint line (99 characters) to `/output/entry.txt` and
-prints it. Standard library only.
+That writes the line to `/output/entry.txt`. Standard library only, no
+dependencies, and the script checks the line stays inside the 1–140
+character gate before writing.
 
-## Referral
-
-Play on make.fun with referral code `ye9vf8mj`.
+Referral code: `ye9vf8mj`
